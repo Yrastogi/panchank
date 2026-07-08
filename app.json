@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "PanchangApp",
+    "slug": "PanchangApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/screen.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/screen.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/screen.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
